@@ -1,0 +1,55 @@
+<svg viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fabián Rodríguez — Web Developer and Designer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E2438"/>
+      <stop offset="0.55" stop-color="#0A1A2B"/>
+      <stop offset="1" stop-color="#07121E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.18" r="0.6">
+      <stop offset="0" stop-color="#3DDC97" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#3DDC97" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3DDC97"/>
+      <stop offset="1" stop-color="#6FE9C0"/>
+    </linearGradient>
+    <style>
+      .ff { font-family: 'Poppins','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif; }
+    </style>
+  </defs>
+
+  <!-- base -->
+  <rect width="1200" height="300" rx="0" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#glow)"/>
+
+  <!-- node mesh (systems / automation motif) -->
+  <g stroke="#3DDC97" stroke-opacity="0.18" stroke-width="1">
+    <line x1="760" y1="60" x2="900" y2="120"/>
+    <line x1="900" y1="120" x2="1040" y2="70"/>
+    <line x1="900" y1="120" x2="980" y2="220"/>
+    <line x1="980" y1="220" x2="1100" y2="200"/>
+    <line x1="760" y1="60" x2="820" y2="180"/>
+    <line x1="820" y1="180" x2="980" y2="220"/>
+  </g>
+  <g fill="#3DDC97" fill-opacity="0.55">
+    <circle cx="760" cy="60" r="3.5"/>
+    <circle cx="1040" cy="70" r="3.5"/>
+    <circle cx="820" cy="180" r="3"/>
+    <circle cx="1100" cy="200" r="3"/>
+    <circle cx="980" cy="220" r="3"/>
+  </g>
+
+  <!-- brand card with monogram -->
+  <g>
+    <rect x="912" y="78" width="148" height="148" rx="30" fill="#FFFFFF"/>
+    <rect x="912" y="78" width="148" height="148" rx="30" fill="none" stroke="#3DDC97" stroke-opacity="0.35" stroke-width="2"/>
+    <text x="986" y="172" text-anchor="middle" class="ff" font-size="62" font-weight="700" fill="#0A1A2B" letter-spacing="1">FR</text>
+    <rect x="958" y="188" width="56" height="5" rx="2.5" fill="url(#mint)"/>
+  </g>
+
+  <!-- text block -->
+  <text x="80" y="108" class="ff" font-size="18" font-weight="600" fill="#3DDC97" letter-spacing="5">WEB DEVELOPER · DESIGNER</text>
+  <text x="78" y="172" class="ff" font-size="58" font-weight="700" fill="#FFFFFF" letter-spacing="0.5">Fabián Rodríguez</text>
+  <rect x="80" y="190" width="116" height="5" rx="2.5" fill="url(#mint)"/>
+  <text x="80" y="232" class="ff" font-size="21" font-weight="400" fill="#9FB3C8">Claudio Andrade Solutions  ·  Costa Rica</text>
+</svg>
